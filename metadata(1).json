@@ -1,0 +1,6 @@
+{
+  "name": "ClipMaster",
+  "description": "Professional Android video cutter and editor powered by Jetpack Media3 and Compose",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
